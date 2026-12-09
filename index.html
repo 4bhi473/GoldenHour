@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UPI Fraud Golden Hour | यूपीआई फ्रॉड गोल्डन आवर</title>
+<meta name="description" content="What to do in the first hour after a UPI scam in India: helpline numbers, official websites and steps. English and Hindi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#12284c;--ink:#1d2733;--muted:#4f5e6d;--paper:#f4f7fa;--card:#fff;--line:#d5dde7;--teal:#0b6b64;--gold:#f2c14e}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans","Noto Sans Devanagari","Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65;font-size:17px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:880px;margin:0 auto}
+.top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:5;border-bottom:1px solid #2a4572}
+.bar{max-width:880px;margin:0 auto;padding:8px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{font-weight:700;font-size:16px}
+.lang{display:flex;border:1px solid #6580a8;border-radius:8px;overflow:hidden;flex-shrink:0}
+.lang button{background:transparent;color:#fff;border:0;padding:6px 14px;font:inherit;font-size:15px;cursor:pointer;min-height:40px}
+.lang button[aria-pressed=true]{background:#fff;color:var(--navy);font-weight:700}
+.hero{background:var(--navy);color:#fff;padding:28px 16px 40px}
+.hero h1{font-size:clamp(28px,6vw,42px);line-height:1.25;margin:0 0 12px}
+.hero p{margin:0 0 22px;color:#d7e1f0;max-width:56ch}
+.call{display:inline-block;background:var(--gold);color:var(--navy);font-weight:700;font-size:22px;padding:14px 26px;border-radius:10px;text-decoration:none}
+.note{display:block;margin-top:12px;font-size:15px;color:#c4d2e8}
+main{padding:0 16px 40px}
+section{margin-top:34px}
+h2{font-size:22px;color:var(--navy);margin:0 0 12px}
+.hint{color:var(--muted);font-size:15px;margin:0 0 12px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px 14px 62px;position:relative;counter-increment:s}
+.steps li::before{content:counter(s);position:absolute;left:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:700}
+.steps b{display:block;color:var(--navy)}
+.steps span{color:var(--muted)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{width:100%;border-collapse:collapse;min-width:360px}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:#e8eef5;color:var(--navy);font-size:15px}
+td a{color:var(--teal);font-weight:700;text-decoration:none;white-space:nowrap;display:inline-block;margin:0 14px 2px 0}
+td small{display:block;color:var(--muted);font-size:14px;line-height:1.5}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card a{color:var(--teal);font-weight:700;word-break:break-word}
+.card p{margin:4px 0 0;color:var(--muted);font-size:15px;line-height:1.5}
+.safe{background:#e3f1ef;border-left:5px solid var(--teal);border-radius:6px;padding:14px 20px}
+.safe ul{margin:0;padding-left:18px}
+.safe li{margin:6px 0}
+footer{background:#e8eef5;padding:20px 16px;color:var(--muted);font-size:14px}
+@media (max-width:520px){.call{display:block;text-align:center}.brand{font-size:14px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="bar">
+  <span class="brand" data-k="brand"></span>
+  <div class="lang" role="group" aria-label="Language / भाषा">
+    <button id="b-en" type="button" aria-pressed="true">English</button>
+    <button id="b-hi" type="button" aria-pressed="false">हिन्दी</button>
+  </div>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1 data-k="h1"></h1>
+  <p data-k="tag"></p>
+  <a class="call" href="tel:1930" data-k="call"></a>
+  <span class="note" data-k="note"></span>
+</div></div>
+
+<main class="wrap">
+  <section><h2 data-k="stepsH"></h2><ol class="steps" id="steps"></ol></section>
+
+  <section>
+    <h2 data-k="banksH"></h2>
+    <p class="hint" data-k="banksHint"></p>
+    <div class="tw"><table>
+      <thead><tr><th data-k="th1"></th><th data-k="th2"></th></tr></thead>
+      <tbody id="banks"></tbody>
+    </table></div>
+  </section>
+
+  <section><h2 data-k="linksH"></h2><div class="grid" id="links"></div></section>
+
+  <section><div class="safe"><h2 data-k="safeH"></h2><ul id="safe"></ul></div></section>
+</main>
+
+<footer><div class="wrap" data-k="foot"></div></footer>
+
+<script>
+var D = {
+  brand:["UPI Fraud Golden Hour","यूपीआई फ्रॉड गोल्डन आवर"],
+  h1:["Lost money on UPI? The first hour matters most.","यूपीआई से पैसे गए? पहला घंटा सबसे ज़रूरी है।"],
+  tag:["Report quickly. It gives police and banks the best chance to stop the money.","जल्दी रिपोर्ट करें। इससे पुलिस और बैंक को पैसे रोकने का सबसे अच्छा मौका मिलता है।"],
+  call:["Call 1930 now","अभी 1930 पर कॉल करें"],
+  note:["National Cyber Crime Helpline. Free, 24 hours a day.","राष्ट्रीय साइबर क्राइम हेल्पलाइन। निःशुल्क, 24 घंटे।"],
+  stepsH:["What to do, in order","क्या करें, इसी क्रम में"],
+  banksH:["Bank helplines","बैंक हेल्पलाइन"],
+  banksHint:["Use the number in your bank's official app, on its website, or on the back of your card. Do not trust a number from a search ad, an SMS or a stranger.","बैंक के आधिकारिक ऐप, वेबसाइट या कार्ड के पीछे दिया नंबर ही इस्तेमाल करें। सर्च विज्ञापन, SMS या किसी अजनबी से मिला नंबर न मानें।"],
+  th1:["Bank","बैंक"],
+  th2:["Helpline (toll-free)","हेल्पलाइन (टोल-फ्री)"],
+  linksH:["Official websites","आधिकारिक वेबसाइट"],
+  safeH:["Remember","याद रखें"],
+  foot:["This is an independent guide, not a government website. Numbers can change, so confirm them on your bank's official app or website.","यह एक स्वतंत्र गाइड है, सरकारी वेबसाइट नहीं। नंबर बदल सकते हैं, इसलिए अपने बैंक के आधिकारिक ऐप या वेबसाइट पर पुष्टि करें।"]
+};
+
+/* [title EN, title HI, detail EN, detail HI] */
+var STEPS = [
+  ["Call 1930","1930 पर कॉल करें",
+   "Tell them the amount, the time, and the UPI ID or phone number the money went to. Ask for a complaint number.",
+   "राशि, समय और जिस यूपीआई आईडी या फ़ोन नंबर पर पैसे गए, वह बताएँ। शिकायत नंबर माँगें।"],
+  ["Call your bank","अपने बैंक को कॉल करें",
+   "Ask them to block UPI, your cards and net banking, and to record a fraud complaint. Use the numbers below.",
+   "यूपीआई, कार्ड और नेट बैंकिंग ब्लॉक करने और धोखाधड़ी की शिकायत दर्ज करने को कहें। नीचे दिए नंबर इस्तेमाल करें।"],
+  ["File a complaint online","ऑनलाइन शिकायत दर्ज करें",
+   "Go to cybercrime.gov.in, choose Report Financial Fraud, and add the details and screenshots. Save the acknowledgement number.",
+   "cybercrime.gov.in पर जाएँ, 'Report Financial Fraud' चुनें और जानकारी व स्क्रीनशॉट जोड़ें। पावती (acknowledgement) नंबर सँभालकर रखें।"],
+  ["Save the evidence","सबूत सुरक्षित रखें",
+   "Keep screenshots of chats, call logs, the payment receipt and the transaction ID (UTR). Do not delete anything.",
+   "चैट, कॉल लॉग, भुगतान की रसीद और ट्रांज़ैक्शन आईडी (UTR) के स्क्रीनशॉट रखें। कुछ भी डिलीट न करें।"],
+  ["Secure your accounts","अपने खाते सुरक्षित करें",
+   "Change your UPI PIN and net banking password. Uninstall any screen-sharing app, such as AnyDesk or TeamViewer, that the caller asked you to install.",
+   "यूपीआई पिन और नेट बैंकिंग पासवर्ड बदलें। कॉल करने वाले के कहने पर इंस्टॉल किया गया AnyDesk या TeamViewer जैसा स्क्रीन-शेयरिंग ऐप हटा दें।"],
+  ["Follow up with your bank","बैंक से फ़ॉलो-अप करें",
+   "Raise a written dispute and keep the reference number. If the bank does not resolve it within 30 days, complain to the RBI Ombudsman at cms.rbi.org.in.",
+   "लिखित शिकायत दें और संदर्भ नंबर रखें। बैंक 30 दिन में समाधान न करे तो cms.rbi.org.in पर आरबीआई लोकपाल को शिकायत करें।"]
+];
+
+/* [bank EN, bank HI, numbers, note EN, note HI]. Add more banks here after checking their official site. */
+var BANKS = [
+  ["State Bank of India (SBI)","भारतीय स्टेट बैंक (SBI)",["1800 1234","1800 2100","1800 11 1109"],
+   "The last number is for reporting unauthorised electronic transactions.","आख़िरी नंबर अनधिकृत इलेक्ट्रॉनिक लेन-देन की रिपोर्ट के लिए है।"],
+  ["HDFC Bank","एचडीएफसी बैंक",["1800 1600","1800 2600"],"",""],
+  ["ICICI Bank","आईसीआईसीआई बैंक",["1800 1080"],"",""],
+  ["Punjab National Bank (PNB)","पंजाब नेशनल बैंक (PNB)",["1800 1800","1800 2021"],"",""],
+  ["Any other bank","कोई अन्य बैंक",[],
+   "Use the number on the back of your card or inside your bank's official app.","अपने कार्ड के पीछे लिखा नंबर या बैंक के आधिकारिक ऐप में दिया नंबर इस्तेमाल करें।"]
+];
+
+/* [name EN, name HI, site, detail EN, detail HI] */
+var LINKS = [
+  ["National Cyber Crime Reporting Portal","राष्ट्रीय साइबर क्राइम रिपोर्टिंग पोर्टल","cybercrime.gov.in",
+   "Report financial fraud and track your complaint.","वित्तीय धोखाधड़ी की रिपोर्ट करें और शिकायत की स्थिति देखें।"],
+  ["RBI Complaint Management System","आरबीआई शिकायत प्रबंधन प्रणाली","cms.rbi.org.in",
+   "Complain to the RBI Ombudsman if your bank does not resolve the issue.","बैंक समाधान न करे तो आरबीआई लोकपाल को शिकायत करें।"],
+  ["NPCI (UPI)","एनपीसीआई (यूपीआई)","npci.org.in",
+   "Official information about UPI and its dispute process.","यूपीआई और उसकी विवाद प्रक्रिया की आधिकारिक जानकारी।"],
+  ["Sanchar Saathi","संचार साथी","sancharsaathi.gov.in",
+   "Report suspicious calls and messages to the Department of Telecommunications.","संदिग्ध कॉल और संदेश दूरसंचार विभाग को रिपोर्ट करें।"]
+];
+
+var SAFE = [
+  ["No bank, police officer or government office will ask for your UPI PIN or OTP.","कोई बैंक, पुलिस अधिकारी या सरकारी दफ़्तर आपसे यूपीआई पिन या OTP नहीं माँगेगा।"],
+  ["You never need your PIN to receive money. If a screen asks for your PIN, money is going out.","पैसे पाने के लिए पिन की ज़रूरत नहीं होती। अगर स्क्रीन पिन माँगे, तो पैसे जा रहे हैं।"],
+  ["Do not pay anyone who promises to get your money back for a fee. That is a second scam.","पैसे वापस दिलाने के नाम पर फ़ीस माँगने वाले को भुगतान न करें। यह दूसरा फ्रॉड है।"]
+];
+
+function tel(n){ return "tel:" + n.replace(/\s/g, ""); }
+
+function render(i){
+  document.documentElement.lang = i ? "hi" : "en";
+  document.title = D.brand[i];
+  document.querySelectorAll("[data-k]").forEach(function(e){ e.textContent = D[e.dataset.k][i]; });
+
+  document.getElementById("steps").innerHTML = STEPS.map(function(s){
+    return "<li><b>" + s[i] + "</b><span>" + s[2 + i] + "</span></li>";
+  }).join("");
+
+  document.getElementById("banks").innerHTML = BANKS.map(function(b){
+    var nums = b[2].map(function(n){ return '<a href="' + tel(n) + '">' + n + "</a>"; }).join("");
+    var note = b[3 + i] ? "<small>" + b[3 + i] + "</small>" : "";
+    return "<tr><td>" + b[i] + "</td><td>" + nums + note + "</td></tr>";
+  }).join("");
+
+  document.getElementById("links").innerHTML = LINKS.map(function(l){
+    return '<div class="card"><b>' + l[i] + '</b><br><a href="https://' + l[2] + '" target="_blank" rel="noopener">' + l[2] + "</a><p>" + l[3 + i] + "</p></div>";
+  }).join("");
+
+  document.getElementById("safe").innerHTML = SAFE.map(function(s){ return "<li>" + s[i] + "</li>"; }).join("");
+
+  document.getElementById("b-en").setAttribute("aria-pressed", String(!i));
+  document.getElementById("b-hi").setAttribute("aria-pressed", String(!!i));
+}
+
+function setLang(i){
+  render(i);
+  try { localStorage.setItem("lang", i ? "hi" : "en"); } catch (e) {}
+}
+
+document.getElementById("b-en").addEventListener("click", function(){ setLang(0); });
+document.getElementById("b-hi").addEventListener("click", function(){ setLang(1); });
+
+var saved = null;
+try { saved = localStorage.getItem("lang"); } catch (e) {}
+render(saved === "hi" ? 1 : 0);
+</script>
+</body>
+</html>
